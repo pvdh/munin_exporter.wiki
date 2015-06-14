@@ -12,11 +12,11 @@ If you haven't used munin in the past but need some specific metrics, just head 
 
 Munin defines counter, gauge and derive as possible data types a plugin may report. Prometheus however uses counter and gauge only. 
 
-Munin|Prometheus
--------------------
-Gauge|Gauge
-Counter|Counter
-Derive|stored as Counter, apply "rate" when graphing. ("deriv" is misleading)
+Munin | Prometheus
+------|--------------
+Gauge | Gauge
+Counter | Counter
+Derive | stored as Counter, apply "rate" when graphing. ("deriv" is misleading)
 
 
 # Limitations
