@@ -8,6 +8,17 @@ If you have been using munin in the past, it should be easy to provide exactly t
 
 If you haven't used munin in the past but need some specific metrics, just head to [munin/contrib](https://github.com/munin-monitoring/contrib) and consider using one of those plugins in combination with munin-node and munin_exporter. It may well be worth the effort.
 
+# data types
+
+Munin defines counter, gauge and derive as possible data types a plugin may report. Prometheus however uses counter and gauge only. 
+
+Munin|Prometheus
+-------------------
+Gauge|Gauge
+Counter|Counter
+Derive|stored as Counter, apply "rate" when graphing. ("deriv" is misleading)
+
+
 # Limitations
 
 * so far, there is no support for multigraph (not even on the roadmap)
